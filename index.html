@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muse 邀請碼互助站｜李麥克自媒體IP研究所</title>
+<meta name="description" content="貼上你的 Muse 邀請碼，就能索取一組還有名額的碼。免登入、有圖解兌換教學。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Muse 邀請碼互助站｜貼碼就能索取，免登入">
+<meta property="og:description" content="大家互相接力，每個人都多拿 10 億 Muse 權杖。李麥克自媒體IP研究所">
+<meta property="og:image" content="https://michaellee-ip.github.io/muse/thumb.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&family=Archivo:wght@700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 親切的鄰家老師，像教室門口的取號機
+   IDEA: 號碼牌——貼碼解鎖後，吐出一張印著邀請碼的票
+   PICTURE: 頂部暖米色大型廣告圖；互助站是大張票券；公仔穿插各步驟
+   COLOUR and TYPE: 暖米底、深藍字、Muse 藍、橘色行動按鈕；Noto Sans TC + Archivo 數字
+   LAYOUT: 品牌列 → 大標題廣告 → 分頁籤 → 單欄內容，手機優先 */
+:root{color-scheme:light dark;--bg:light-dark(#fbf6ee,#14120f);--card:light-dark(#fff,#1f1c18);--ink:light-dark(#1b2338,#efe9df);--mute:light-dark(#6b6559,#a9a194);--line:light-dark(#eadfcd,#3a342b);--blue:light-dark(#1e5fe0,#6c9cff);--acc:#f0642d;--ok:light-dark(#11806f,#4cc3b2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:radial-gradient(1100px 600px at 85% -10%,light-dark(#ffe6d4,#2a1d16),transparent 60%),radial-gradient(900px 500px at -10% 30%,light-dark(#e2ecff,#13203a),transparent 60%),var(--bg);background-attachment:fixed;color:var(--ink);font:16px/1.6 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:720px;margin:0 auto;padding:0 max(4vw,16px) 56px}
+h1,h2,h3{line-height:1.2;text-wrap:balance;margin:0}
+.num{font-family:Archivo,"Noto Sans TC",sans-serif}
+img{max-width:100%;display:block}
+a{color:var(--blue)}
+button,.btn{font:inherit;min-height:44px;border-radius:12px;border:0;cursor:pointer;padding:10px 18px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;text-align:center}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+button:disabled{opacity:.45;cursor:not-allowed}
+.hint{color:var(--mute);font-size:14px;margin:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:20px}
+.card h2{font-size:21px;margin-bottom:10px}
+.main{background:var(--acc);color:#fff;width:100%;font-size:18px;min-height:52px}
+.ok{background:var(--ok);color:#fff}.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.brand{display:flex;align-items:center;gap:12px;padding:14px 0}
+.brand img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 18%;background:#fff;border:2px solid var(--line)}
+.brand b{display:block;font-size:16px}.brand span{font-size:13px;color:var(--mute)}
+.fb{margin-left:auto;background:#1877f2;color:#fff;font-size:14px;padding:8px 14px;white-space:nowrap}
+.ad{display:block;border-radius:22px;overflow:hidden;background:#fbeedd;box-shadow:0 10px 30px rgba(120,80,30,.15);margin-bottom:14px;text-decoration:none;color:inherit}
+.ad h1{font-size:clamp(26px,6.6vw,40px);font-weight:900;padding:20px 20px 0;color:#1b2338}
+.ad h1 em{font-style:normal;color:var(--acc);white-space:nowrap}
+.ad img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 12%}
+.ad div{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;padding:12px 18px;background:#f6e2c4;color:#3b2a12}
+.ad div span{background:var(--acc);color:#fff;border-radius:999px;padding:8px 16px;font-weight:800;white-space:nowrap}
+.tabs{position:sticky;top:0;z-index:5;background:var(--bg);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:8px 0;border-bottom:1px solid var(--line);margin-bottom:20px}
+.tabs a{min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:10px;font-weight:700;text-decoration:none;color:var(--mute);font-size:15px;line-height:1.25;padding:0 4px}
+.tabs a[aria-current=page]{background:var(--blue);color:#fff}
+</style>
+<div class="wrap">
+<header class="brand">
+  <img src="banner2.jpg" alt="麥克老師卡通頭像">
+  <div><b>李麥克自媒體IP研究所</b><span>Muse 邀請碼互助站</span></div>
+  <a class="btn fb" href="https://www.facebook.com/share/19iSf5p3go/?mibextid=wwXIfr" target="_blank" rel="noopener">追蹤麥克老師</a>
+</header>
+<a class="ad" href="#learn">
+  <h1>跟麥克老師打造你的 AI 數位助理 <em>Claude x Muse</em></h1>
+  <img src="banner2.jpg" alt="李麥克 IP 定位師卡通圖：拿著手機、身邊有社群數據和上升圖表">
+  <div><b>李麥克｜自媒體 IP 定位師</b><span>認識麥克老師</span></div>
+</a>
+<nav class="tabs">
+  <a href="#guide" data-tab="guide">兌換教學</a>
+  <a href="#pool" data-tab="pool">互助站</a>
+  <a href="#learn" data-tab="learn">跟老師學<br>AI 自媒體</a>
+</nav>
+
+<!-- ============ 兌換教學 ============ -->
+<style>
+.what{display:grid;gap:14px}
+.what img,.pic{border-radius:16px;background:#fff}
+.howto{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#eef4fd;margin-bottom:20px}
+ol.simple{margin:0;padding-left:1.3em}ol.simple li{margin:6px 0}
+</style>
+<section id="guide" data-view>
+  <div class="card what">
+    <h2>Muse 是什麼？</h2>
+    <img src="m-float.jpg" alt="Muse 玩偶和身邊各種生活小物">
+    <p style="margin:0">Muse 是 Meta 推出的個人 AI 助理 App，可以幫你聊天、查資料、規劃事情。新用戶在加入後 <b>48 小時內</b>兌換朋友的邀請碼，你和朋友就能<b>各拿 10 億 Muse 權杖</b>（使用額度）。每個邀請碼最多給 30 個人用。</p>
+  </div>
+  <div class="card">
+    <h2>用互助站的流程</h2>
+    <ol class="simple">
+            <li>下載 Muse，註冊完到「邀請朋友」頁刮開銀色區塊，找到自己的碼。</li>
+      <li>到「互助站」貼上自己的碼，「索取」就會解鎖。</li>
+      <li>按「索取一個邀請碼」，拿到別人的碼後到 Muse 兌換。</li>
+      <li>兌換完回來按「兌換成功」，讓大家的統計更準。</li>
+    </ol>
+  </div>
+  <img class="pic" src="muse.jpg" alt="Muse 的四個玩偶夥伴" style="margin-bottom:16px">
+  <div class="howto"><img src="steps.jpg" alt="Muse 下載與兌換流程五步驟圖：下載、刮除顯示、點兌換、貼上代碼、收到上限通知"></div>
+  <a class="btn main" href="#pool">看懂了，去互助站</a>
+</section>
+
+<!-- ============ 互助站 ============ -->
+<style>
+.hero img{width:100%;border-radius:20px;margin-bottom:14px;background:#fff}
+.hero h2{font-size:clamp(26px,6.5vw,36px);font-weight:900}
+.hero p{margin:8px 0 16px;color:var(--mute)}
+.flow{display:flex;flex-wrap:wrap;gap:6px;font-size:13px;margin-bottom:18px}
+.flow span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:20px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 6px;text-align:center}
+.stat b{display:block;font-size:clamp(24px,6vw,32px);color:var(--blue)}
+.stat span{font-size:13px;color:var(--mute)}
+.notice{background:#fff4ec;border:2px solid var(--acc);color:#7a2d0c;border-radius:16px;padding:16px;margin-bottom:20px}
+.notice a{color:#c2410c;font-weight:700}
+.period{font-size:14px;color:var(--mute);margin:-8px 0 16px}
+</style>
+<section id="pool" data-view hidden>
+  <div class="hero">
+    <img src="mike-muse.jpg" alt="麥克老師和 Muse 的四個玩偶夥伴">
+    <h2>Muse 邀請碼互助站</h2>
+    <p>先貼上你自己的碼，就能索取一組別人還有名額的碼。大家互相幫忙，每個人都能多拿 10 億 Muse 權杖。</p>
+  </div>
+  <p class="period" id="period"></p>
+  <div class="flow"><span>① 註冊 Muse</span><span>② 找到自己的碼</span><span>③ 貼到互助站</span><span>④ 解鎖索取</span><span>⑤ 拿到別人的碼</span><span>⑥ 回報結果</span></div>
+  <div class="notice" id="ended" hidden><b>這一波互助活動已經結束，謝謝大家的接力！</b><br>兌換教學還可以看，也歡迎到「跟老師學 AI 自媒體」做 IP 定位健檢。</div>
+    <div class="stats">
+    <div class="stat"><b class="num" id="sCodes">–</b><span>可用的碼</span></div>
+    <div class="stat"><b class="num" id="sLeft">–</b><span>剩餘名額</span></div>
+    <div class="stat"><b class="num" id="sOk">–</b><span>成功兌換</span></div>
+  </div>
+
+<style>
+.step{font-size:13px;font-weight:700;color:var(--blue);margin-bottom:4px}
+label{display:block;font-weight:700;margin:10px 0 4px}
+input{width:100%;font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.two{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:10px}
+.err{color:var(--acc);font-size:14px;min-height:20px;margin:6px 0 0}
+.withpic{display:grid;grid-template-columns:minmax(0,1fr) 96px;gap:12px;align-items:center;margin-bottom:6px}
+.withpic img{border-radius:16px}
+.mine{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;font-size:14px}
+.mine b{font-size:18px;letter-spacing:.08em}
+.mine input{width:76px;min-height:40px}
+.mine button{min-height:40px;padding:6px 12px;font-size:14px}
+.share{background:var(--ok);color:#fff;width:100%;margin-top:12px}
+</style>
+  <div class="card">
+    <div class="withpic"><div><div class="step">第一步</div><h2 style="margin:0">貼上我的邀請碼</h2><p class="hint" style="margin-top:4px">把你自己的碼分享出來，就能解鎖索取</p></div><img src="m-laptop.jpg" alt=""></div>
+    <form id="add">
+      <div class="two">
+        <div><label for="fCode">我的邀請碼（6 碼）</label><input id="fCode" maxlength="6" autocomplete="off" placeholder="例如 AB12CD"></div>
+        <div><label for="fLeft">還剩幾次</label><input id="fLeft" type="number" inputmode="numeric" min="1" max="30" value="30"></div>
+      </div>
+      <p class="hint" style="margin-top:6px">新註冊的碼是 30 次；傳過別處的碼，請到 Muse「邀請朋友」頁看實際剩幾次再填。每個碼會展示 7 天，到期前可以按「延長」。</p>
+      <p class="err" id="err"></p>
+      <button class="main" type="submit" id="addBtn">貼上我的碼</button>
+    </form>
+    <div id="mineBox" hidden>
+      <p class="hint" style="margin-top:14px">你貼過的碼（次數不對可以自己改）：</p>
+      <div id="mine"></div>
+      <button class="share" id="share">分享互助站給朋友，讓你的碼更快被用掉</button>
+    </div>
+  </div>
+
+<style>
+.ticket{position:relative;background:var(--card);border:2px dashed var(--blue);border-radius:20px;padding:24px 20px;text-align:center;margin-bottom:20px}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:26px;height:26px;border-radius:50%;background:var(--bg);transform:translateY(-50%)}
+.ticket::before{left:-15px;border-right:2px dashed var(--blue)}.ticket::after{right:-15px;border-left:2px dashed var(--blue)}
+.code{font-size:clamp(40px,12vw,58px);letter-spacing:.12em;font-weight:800;margin:4px 0;color:var(--blue)}
+.row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
+.msg{min-height:24px;margin-top:12px;font-weight:700;color:var(--ok)}
+.pop{animation:pop .35s ease}@keyframes pop{from{transform:scale(.93);opacity:.3}to{transform:none;opacity:1}}
+.next{margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);font-size:14px}
+</style>
+  <section class="ticket" aria-live="polite">
+    <div class="step">第二步</div>
+    <div id="tEmpty">
+      <img src="m-gift.jpg" alt="Muse 玩偶和兩個禮物" style="width:150px;margin:0 auto 6px;border-radius:20px">
+      <h2 style="font-size:21px;margin-bottom:6px">索取一組邀請碼</h2>
+      <p class="hint" id="lockHint" style="margin-bottom:14px">先貼上你自己的碼，這裡就會解鎖</p>
+      <button class="main" id="claim" disabled>索取一個邀請碼</button>
+    </div>
+    <div id="tShow" hidden>
+      <img src="m-orb.jpg" alt="" style="width:110px;margin:0 auto 4px;border-radius:20px">
+      <p class="hint">你拿到的邀請碼</p>
+      <div class="code num" id="tCode"></div>
+      <p class="hint">這個碼還剩 <b class="num" id="tLeft"></b> 次</p>
+      <div class="row"><button class="ok" id="copy">複製邀請碼</button></div>
+      <p class="hint" style="margin-top:14px">到 Muse「邀請朋友」頁點左上角「兌換」貼上。兌換完回來告訴大家結果：</p>
+      <div class="row">
+        <button class="ok" data-r="ok">兌換成功</button>
+        <button class="ghost" data-r="unused">沒用到</button>
+        <button class="ghost" data-r="full">這個碼已額滿或無效</button>
+      </div>
+    </div>
+    <div class="msg" id="msg"></div>
+    <div class="next">拿到碼了嗎？順便做個 <a href="#learn">IP 定位健檢</a>，看看你的自媒體幾分</div>
+  </section>
+
+<style>
+.list{list-style:none;margin:0;padding:0}
+.list li{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.list .c{font-size:18px;font-weight:800;letter-spacing:.08em}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--blue)}
+.list .n{white-space:nowrap;font-size:14px;color:var(--mute)}
+.list li.done{opacity:.45}.list li.done .bar i{background:var(--mute)}
+.del{min-height:32px;padding:4px 10px;font-size:13px;background:transparent;border:1px solid var(--acc);color:var(--acc)}
+</style>
+  <div class="card">
+    <h2>目前的邀請碼</h2>
+    <p class="hint" style="margin-bottom:6px">次數由大家回報統計，被兩個人回報額滿、或貼上超過 7 天的碼會自動下架；每支手機一天最多索取 3 組。實際次數以 Muse App 裡顯示的為準。</p>
+    <ul class="list" id="list"><li><span class="hint">讀取中…</span></li></ul>
+  </div>
+  <p class="hint">本站為粉絲自發的互助站，與 Meta 官方無關。請只貼自己的邀請碼，不要在任何網站輸入你的帳號密碼。</p>
+</section>
+
+<!-- ============ 跟老師學 AI 自媒體 ============ -->
+<style>
+.me{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:18px;align-items:center}
+.me img{border-radius:18px;aspect-ratio:3/4;object-fit:cover;object-position:center 20%}
+.me h2{font-size:clamp(24px,5.5vw,30px);margin-bottom:8px}
+.me p{margin:0 0 8px;font-size:15px}
+.tag{display:inline-block;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:13px;margin:2px 4px 2px 0}
+.svc{display:grid;gap:10px}
+.svc div{padding:12px 14px;border-radius:12px;border-left:6px solid var(--c);background:var(--bg)}
+.svc b{display:block;font-size:16px}.svc span{font-size:14px;color:var(--mute)}
+.sys{border-radius:16px;overflow:hidden;border:1px solid var(--line);margin-bottom:20px}
+@media(max-width:560px){.me{grid-template-columns:minmax(0,1fr)}.me img{max-height:420px;aspect-ratio:auto}}
+</style>
+<section id="learn" data-view hidden>
+  <div class="card me">
+    <img src="photo.jpg" alt="李麥克老師本人照片，雙手交叉微笑">
+    <div>
+      <h2>我是李麥克</h2>
+      <p>自媒體 IP 定位師，李麥克自媒體IP研究所。</p>
+      <p class="hint" style="font-size:15px">平常用 Claude 教大家打造 AI 數位助理。從兒童美術教育跨到自媒體教學，現在專門陪實體店老闆、上班族找出自己的定位，再用 AI 把內容、口播、直播和日常工作變輕鬆。</p>
+      <div style="margin-top:8px"><span class="tag">個人 IP 定位</span><span class="tag">AI 內容</span><span class="tag">口播直播</span><span class="tag">AI 數位助理</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>我可以幫你什麼？</h2>
+    <p class="hint" style="margin-bottom:12px">先把定位找清楚，再依你的需求選一條路往下走。</p>
+    <div class="svc">
+      <div style="--c:#d9445a"><b>先找定位：基礎 IP 定位課</b><span>找出你的個人特色，確定自媒體要往哪裡走。每條路線都從這裡開始。</span></div>
+      <div style="--c:#e8792b"><b>想快速產出內容：AI 效率變現</b><span>用 AI 做圖文和影片，再往數字人、AI 短劇延伸，降低製作成本。</span></div>
+      <div style="--c:#d93030"><b>想露臉經營品牌：真人口播</b><span>從零學會拍、會說，完成你的第一支口播影片，再進階剪輯與表達。</span></div>
+      <div style="--c:#2f9a48"><b>想跟客人即時互動：直播實戰</b><span>學會開播、互動技巧和直播流程，提升控場與成交。</span></div>
+      <div style="--c:#8a4bb8"><b>想讓 AI 替你做事：AI 助理實戰</b><span>打造專屬 AI 助理，把常用任務和工作流程自動化。</span></div>
+    </div>
+  </div>
+  <div class="sys"><img src="system.jpg" alt="李麥克老師自媒體流量系統圖：必修基礎 IP 定位課，之後分 A 到 D 四條進階路線"></div>
+
+<style>
+.quiz{border:2px solid var(--blue)}
+.qbar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin:6px 0 16px}.qbar i{display:block;height:100%;background:var(--blue);transition:width .3s}
+.qq{font-size:clamp(20px,5vw,24px);font-weight:800;line-height:1.35;min-height:3em}
+.qk{font-size:13px;font-weight:700;color:var(--acc)}
+.yn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.yn button{min-height:56px;font-size:18px}
+.score{font-size:clamp(48px,14vw,72px);font-weight:800;color:var(--blue);line-height:1}
+.tips{list-style:none;padding:0;margin:14px 0}
+.tips li{background:var(--bg);border-radius:12px;padding:10px 12px;margin-bottom:8px;font-size:15px}
+.tips b{color:var(--acc)}
+details{margin-top:12px}summary{cursor:pointer;font-weight:700;color:var(--blue);min-height:44px;display:flex;align-items:center}
+</style>
+  <div class="card quiz" id="quiz">
+    <div class="step">小遊戲</div>
+    <h2>IP 定位健檢：8 題是非題，1 分鐘看懂你的自媒體</h2>
+    <div id="qBox">
+      <div class="qbar"><i id="qBar" style="width:0"></i></div>
+      <div class="qk" id="qK"></div>
+      <div class="qq" id="qQ"></div>
+      <div class="yn"><button class="ok" data-a="1">有／是</button><button class="ghost" data-a="0">沒有／不是</button></div>
+    </div>
+    <div id="qRes" hidden>
+      <p class="hint">你的 IP 定位分數</p>
+      <div class="score num" id="qScore"></div>
+      <p style="font-weight:700;margin:8px 0 0" id="qLevel"></p>
+      <ul class="tips" id="qTips"></ul>
+      <p class="hint">這些都整理在麥克老師的 IP 定位懶人包裡：先賣人，再賣貨，流量穩定後再做銷售。</p>
+      <div class="row" style="justify-content:stretch">
+        <button class="main" id="qShare">轉發給朋友，一起來健檢</button>
+        <button class="ghost" id="qAgain" style="width:100%">再測一次</button>
+      </div>
+      <p class="msg" id="qMsg"></p>
+      <details><summary>看完整 IP 定位懶人包</summary><img src="guides.jpg" alt="IP 定位無痛起號 6 大指南、版面裝修打造你的社交名片、定位的 6 把鑰匙三張懶人包" style="border-radius:14px"></details>
+    </div>
+  </div>
+
+  <div class="card" style="text-align:center">
+    <h2 style="margin-bottom:6px">想聊聊你的定位？</h2>
+    <p class="hint" style="margin-bottom:12px">到臉書追蹤麥克老師，私訊你的健檢分數，聊聊你適合從哪一步開始。</p>
+    <a class="btn main" href="https://www.facebook.com/share/19iSf5p3go/?mibextid=wwXIfr" target="_blank" rel="noopener">到臉書找麥克老師</a>
+  </div>
+</section>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const END=new Date(2027,0,10,23,59,59);          // 活動結束：2027/1/10
+const TTL=7*24*3600*1000;                         // 每個碼展示 7 天
+const ended=()=>Date.now()>END.getTime();
+$('period').textContent='活動期間：即日起到 2027 年 1 月 10 日';
+
+/* 分頁 */
+function route(){
+  const h=location.hash.slice(1),t=['guide','pool','learn'].includes(h)?h:'guide';
+  document.querySelectorAll('[data-view]').forEach(s=>s.hidden=s.id!==t);
+  document.querySelectorAll('[data-tab]').forEach(a=>{if(a.dataset.tab===t)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+}
+addEventListener('hashchange',()=>{route();const n=document.querySelector('.tabs');if(scrollY>n.offsetTop)n.scrollIntoView()});route();
+/* 每次打開都從最上面開始看 */
+try{history.scrollRestoration='manual'}catch(e){}
+const toTop=()=>scrollTo(0,0);
+toTop();requestAnimationFrame(toTop);addEventListener('load',toTop);addEventListener('pageshow',toTop);setTimeout(toTop,300);
+
+/* 互助站（Google 版） */
+let st={ended:false,codes:[],mine:[],totalOk:0},cur=null,busy=false;
+let DEVICE='';
+try{DEVICE=localStorage.getItem('museDevice')||''}catch(e){}
+if(!DEVICE){DEVICE='d'+Math.random().toString(36).slice(2)+Date.now().toString(36);try{localStorage.setItem('museDevice',DEVICE)}catch(e){}}
+let PAGE='';
+const say=t=>$('msg').textContent=t;
+const API='https://script.google.com/macros/s/AKfycbxACZkN8SrKVFXARIzk3jfKIfLJcn5yF-Rc0ymkQPDNHykhTwKDAaVgMd_mtAKRpQz1/exec';
+const run=async(fn,...args)=>{let r;try{r=await fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({fn,args})}).then(x=>x.json())}catch(e){throw '連線失敗，請稍後再試'}if(!r.ok)throw String(r.error||'發生錯誤').replace(/^Exception:\s*/,'');return r.data};
+PAGE=location.origin+location.pathname;
+
+function render(){
+  $('ended').hidden=!st.ended;
+  const L=st.codes.filter(x=>x.left>0);
+  $('sCodes').textContent=L.length;
+  $('sLeft').textContent=L.reduce((a,x)=>a+x.left,0);
+  $('sOk').textContent=st.totalOk;
+  const shown=[...st.codes].sort((a,b)=>(b.left>0)-(a.left>0)||b.left-a.left);
+  $('list').innerHTML=shown.length?shown.map(x=>`<li class="${x.left>0?'':'done'}"><span class="c num">${esc(x.id)}</span><div class="bar"><i style="width:${Math.max(0,Math.min(30,x.left))/30*100}%"></i></div><span class="n">${x.left>0?'剩 <b class="num">'+esc(x.left)+'</b> 次':'已額滿'}</span><span></span></li>`).join(''):'<li><span class="hint">還沒有人貼碼，當第一個接力的人吧！</span></li>';
+  $('mineBox').hidden=!st.mine.length;
+  $('mine').innerHTML=st.mine.map(x=>`<div class="mine"><b class="num">${esc(x.id)}</b><span>剩</span><input type="number" min="0" max="30" value="${esc(x.left)}" data-own="${esc(x.id)}" aria-label="${esc(x.id)} 剩餘次數"><span>次・${x.expired?'已過期':'還會展示 '+esc(x.days)+' 天'}</span><button class="ghost" data-ext="${esc(x.id)}">延長 7 天</button></div>`).join('');
+  const unlocked=st.mine.length>0&&!st.ended;
+  $('claim').disabled=!unlocked||busy;$('addBtn').disabled=st.ended||busy;
+  $('lockHint').textContent=st.ended?'活動已結束':unlocked?'已解鎖！按下去，系統會輪流分配一組碼給你':'先在上面貼上你自己的碼，這裡就會解鎖';
+}
+function show(){
+  $('tEmpty').hidden=!!cur;$('tShow').hidden=!cur;
+  if(cur){$('tCode').textContent=cur.id;$('tLeft').textContent=cur.left;const t=$('tShow');t.classList.remove('pop');void t.offsetWidth;t.classList.add('pop')}
+}
+async function load(){try{st=await run('getState',DEVICE);render()}catch(e){$('list').innerHTML='<li><span class="hint">讀取失敗，請重新整理</span></li>'}}
+
+$('add').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const c=$('fCode').value.trim().toUpperCase(),n=parseInt($('fLeft').value,10);
+  if(!/^[A-Z0-9]{6}$/.test(c)){$('err').textContent='邀請碼要是 6 個英文或數字';return}
+  if(!(n>=1&&n<=30)){$('err').textContent='次數請填 1 到 30';return}
+  busy=true;render();$('err').textContent='送出中…';
+  try{st=await run('addCode',c,n,DEVICE);$('err').textContent='';$('fCode').value='';$('fLeft').value=30;say('已貼上 '+c+'，索取已解鎖！')}
+  catch(err){$('err').textContent=err}
+  busy=false;render();
+});
+$('mine').addEventListener('change',async e=>{
+  const id=e.target.dataset.own;if(!id)return;
+  try{st=await run('updateMine',id,e.target.value,DEVICE);say('已更新 '+id+' 的次數');render()}catch(err){say(err)}
+});
+$('mine').addEventListener('click',async e=>{
+  const id=e.target.dataset.ext;if(!id)return;
+  try{st=await run('extend',id,DEVICE);say(id+' 已延長 7 天');render()}catch(err){say(err)}
+});
+$('claim').addEventListener('click',async()=>{
+  busy=true;render();say('分配中…');
+  try{
+    const r=await run('claim',DEVICE);st=r.state;
+    if(r.none){say('目前沒有可用的碼，分享互助站讓更多人來接力吧！')}
+    else{cur={id:r.code,left:r.left};say('');show()}
+  }catch(err){say(err)}
+  busy=false;render();
+});
+$('copy').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(cur.id);say('已複製 '+cur.id)}catch(e){say('請長按上面的邀請碼複製：'+cur.id)}
+});
+document.querySelectorAll('[data-r]').forEach(b=>b.addEventListener('click',async()=>{
+  const r=b.dataset.r;
+  try{
+    st=await run('report',cur.id,r,DEVICE);
+    say(r==='ok'?'謝謝回報！祝你用得開心':r==='unused'?'已把這一次名額還回去':'收到回報，再索取一組試試');
+  }catch(err){say(err);return}
+  cur=null;show();render();
+}));
+async function copyText(t,el,okMsg){try{await navigator.clipboard.writeText(t);el.textContent=okMsg}catch(e){el.textContent='請複製這段文字分享：'+t}}
+$('share').addEventListener('click',()=>copyText('我在「Muse 邀請碼互助站」貼了我的邀請碼！新註冊 Muse 的朋友，先貼你自己的碼就能索取一組，大家都能多拿 10 億權杖：'+PAGE,$('msg'),'分享文字已複製，貼到臉書或 LINE 就可以了'));
+render();load();setInterval(load,30000);
+
+/* IP 定位健檢 */
+const Q=[
+ ['目標對象','你清楚知道，自己的自媒體到底想幫助誰嗎？','先寫下你最想幫的那一種人，越具體越好，例如「剛開店的烘焙老闆」。'],
+ ['價值主張','你能用一句話說出，你幫人解決什麼問題嗎？','把你能解決的具體痛點寫成一句話，讓人一看就懂。'],
+ ['信任機制','你會分享自己的過程或客戶案例嗎？','多分享過程和客戶案例，信任是從共鳴和結果來的。'],
+ ['表達結構','你有固定的發文節奏和內容格式嗎？','先訂一個做得到的節奏，例如一週三篇，固定格式更好持續。'],
+ ['變現路徑','你清楚經營自媒體要靠什麼賺錢嗎？','先想清楚是流量變現、接商案，還是賣自己的產品。'],
+ ['流量漏斗','別人看完你的內容，知道下一步去哪裡找你嗎？','設計一個承接入口，例如私訊關鍵字或 LINE，讓流量變成可經營的名單。'],
+ ['版面裝修','你的大頭照是清楚的真人照片嗎？','實體穿得美，帳號不能裸奔：換一張清楚的真人照，別用動物或卡通圖。'],
+ ['版面裝修','你的個人簡介有寫清楚你是誰、在哪裡、能提供什麼嗎？','簡介要交代你是誰、所在地、專業年資和服務價值。']
+];
+let qi=0,ans=[];
+function qShow(){
+  $('qBox').hidden=qi>=Q.length;$('qRes').hidden=qi<Q.length;
+  if(qi<Q.length){$('qK').textContent=`第 ${qi+1} 題・${Q[qi][0]}`;$('qQ').textContent=Q[qi][1];$('qBar').style.width=qi/Q.length*100+'%';return}
+  const s=ans.filter(Boolean).length;
+  $('qScore').textContent=`${s} / ${Q.length}`;
+  $('qLevel').textContent=s>=7?'你的定位很清楚了，接下來就是持續輸出，讓流量變成成交。':s>=4?'方向有了，補上下面幾個缺口，自媒體會更好經營。':'先別急著拍片，把定位找清楚，後面會省很多力氣。';
+  const miss=Q.filter((q,i)=>!ans[i]);
+  $('qTips').innerHTML=miss.length?miss.map(q=>`<li><b>${esc(q[0])}</b>：${esc(q[2])}</li>`).join(''):'<li>8 題全拿！記得把定位持續做下去，先賣人，再賣貨。</li>';
+}
+document.querySelectorAll('[data-a]').forEach(b=>b.addEventListener('click',()=>{ans[qi]=b.dataset.a==='1';qi++;qShow()}));
+$('qAgain').addEventListener('click',()=>{qi=0;ans=[];$('qMsg').textContent='';qShow()});
+$('qShare').addEventListener('click',()=>{const s=ans.filter(Boolean).length;copyText(`我做了李麥克老師的「IP 定位健檢」，拿到 ${s}/${Q.length} 分！8 題是非題，1 分鐘看懂你的自媒體缺什麼，你也來測測看：${PAGE}`,$('qMsg'),'分享文字已複製，貼到臉書或 LINE 就可以了')});
+qShow();
+}
+</script>
+</body>
+</html>
